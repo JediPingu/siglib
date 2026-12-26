@@ -13,3 +13,8 @@ double frequency_cross_correlation(std::vector<double> samples,
 
 std::vector<std::complex<double>>
 fast_fourier_transform(std::vector<double> samples);
+
+std::vector<double> mel_power_spectrum(const std::vector<double> &samples,
+                                       int n_mels);
+
+std::vector<double> power_spectrum(const std::vector<double> &samples)
